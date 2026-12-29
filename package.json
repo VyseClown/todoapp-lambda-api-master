@@ -14,12 +14,12 @@
   "author": "Alessandro",
   "license": "ISC",
   "dependencies": {
-    "@middy/core": "^1.0.0-beta.5",
-    "body-parser": "^1.18.3",
-    "cors": "^2.8.5",
-    "express": "^4.16.4",
-    "helmet": "^3.15.0",
-    "mongoose": "^5.4.9",
-    "serverless-http": "^1.9.0"
+    "@middy/core": "^7.9.2",
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "mongoose": "^9.14.1",
+    "serverless-http": "^4.0.0"
   }
 }
